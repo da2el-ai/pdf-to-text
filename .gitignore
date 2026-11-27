@@ -1,0 +1,10 @@
+.DS_Store
+local/
+.claude/settings.local.json
+CLAUDE.local.md
+.venv/
+output/
+__pycache__/
+sample/
+.env
+poc/
